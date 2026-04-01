@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+.env*.local
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.python-version
+.idea/
+.vscode/
+*.pt
+room_test.jpg
+result.jpg

@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ring: rgba(46, 230, 214, 0.35);
+}
+
+body {
+  @apply bg-void text-mist antialiased min-h-screen;
+}
+
+::selection {
+  @apply bg-accent/30 text-white;
+}
+
+/* RuView observatory (ui/observatory/css/observatory.css) — fonts + HUD motion */
+.ruview-observatory {
+  font-family: var(--font-rv-inter), system-ui, sans-serif;
+}
+
+.ruview-observatory .rv-mono {
+  font-family: var(--font-rv-mono), ui-monospace, monospace;
+}
+
+@keyframes rv-pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+.ruview-observatory .rv-pulse-dot {
+  animation: rv-pulse-dot 2s ease-in-out infinite;
+}
+
+.ruview-observatory .rv-vital-bar-fill {
+  transition: width 0.5s ease;
+}
